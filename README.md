@@ -1,6 +1,6 @@
 # [RDO-Express](https://rdo-express.onrender.com)
 
-Revogado Acesso 01/12/26
+Site acesso revogado 01/12/26
 
 Interface de gestão logística e automação de atendimento integrada via WhatsApp.
 
