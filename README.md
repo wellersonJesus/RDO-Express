@@ -1,5 +1,7 @@
 # [RDO-Express](https://rdo-express.onrender.com)
 
+Revogado Acesso 01/12/26
+
 Interface de gestão logística e automação de atendimento integrada via WhatsApp.
 
 O ecossistema **RDO-Express** foi projetado para centralizar o fluxo operacional de entregas. Utilizando a **Evolution API** como gateway e **Google Apps Script** como motor de persistência, o sistema automatiza a captura de pedidos, monitoramento de grupos, gestão de colaboradores e cálculos financeiros (tarifas dinâmicas e comissões) em tempo real. A arquitetura atual é totalmente conteinerizada, garantindo escalabilidade e facilidade no deploy via Docker.
